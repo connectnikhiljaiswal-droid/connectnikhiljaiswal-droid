@@ -1,12 +1,22 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,50:00f2fe,100:667eea&height=280&section=header&text=Nikhil%20Jaiswal&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20|%20Business%20Analyst&descAlignY=60"/>
+
 # 👋 Hi, I'm Nikhil Jaiswal
 
-### 📊 Data Analyst | Business Intelligence | SQL | Power BI | Tableau | Python
+### 📊 Turning Data into Actionable Business Insights
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Data+Analyst;Power+BI+Developer;SQL+Enthusiast;Excel+Expert;Python+for+Data+Analytics" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1200&center=true&vCenter=true&width=900&lines=Data+Analyst;Business+Analyst;Power+BI+Developer;SQL+Developer;Python+Enthusiast;Excel+Automation;Tableau+Developer;Business+Intelligence+Specialist"/>
 
-<img src="https://media.tenor.com/2uyENRmiUt0AAAAC/coding.gif" width="700"/>
+<p align="center">
+
+<img src="https://img.shields.io/badge/Data%20Analyst-00C853?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Business%20Analyst-2962FF?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Open%20to%20Work-success?style=for-the-badge"/>
+
+</p>
 
 </div>
 
@@ -14,76 +24,38 @@
 
 # 🚀 About Me
 
-<img align="right" width="320" src="https://media.tenor.com/qJ5evVs-_uUAAAAC/coding.gif"/>
+<img align="right" width="380" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif">
 
-🎯 Passionate about transforming raw data into actionable business insights.
+I am a passionate **Data Analyst** with hands-on experience in transforming raw data into meaningful business insights.
 
-📊 Skilled in building interactive dashboards and business reports.
+I specialize in creating interactive dashboards, analyzing business performance, and solving real-world problems using data.
 
-💡 Strong interest in Data Analytics, Business Intelligence, and Data Visualization.
+### 💡 What I Do
 
-🌱 Currently learning
-- Machine Learning
-- Microsoft Fabric
-- Azure Data Fundamentals
-
-🎓 Technical Skills
-- Advanced Excel
-- SQL
-- Power BI
-- Tableau
-- Python
-- Statistics
+- 📊 Build Interactive Power BI Dashboards
+- 📈 Analyze Business Performance
+- 📉 Create Tableau Reports
+- 🗄 SQL Data Analysis
+- 🐍 Python for Data Analytics
+- 📋 Advanced Excel Automation
+- 📊 Statistical Analysis
+- 📑 Business Reporting
 
 ---
 
-# 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-## 📊 Business Intelligence
+<p align="center">
 
-<p>
-
-<img src="https://skillicons.dev/icons?i=excel" height="60"/>
-
-<img src="https://img.icons8.com/color/96/power-bi.png" height="60"/>
-
-<img src="https://img.icons8.com/color/96/tableau-software.png" height="60"/>
+<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,r"/>
 
 </p>
 
----
-
-## 🗄 Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql" height="60"/>
-
-<img src="https://skillicons.dev/icons?i=postgres" height="60"/>
-
-</p>
-
----
-
-## 🐍 Programming
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=python" height="60"/>
-
-<img src="https://skillicons.dev/icons?i=pandas" height="60"/>
-
-</p>
-
----
-
-## 📈 Data Analytics
-
-<p>
+<p align="center">
 
 <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql"/>
 
@@ -91,147 +63,28 @@
 
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel"/>
 
-</p>
-
----
-
-# 📂 Featured Projects
-
-## 📊 Bank Analytics Dashboard
-
-<img src="https://media.tenor.com/kHcmsxlKHEAAAAAC/working-from.gif" width="500">
-
-✔ Loan Performance Analysis
-
-✔ Customer Analytics
-
-✔ Branch Performance
-
-✔ Financial KPIs
-
-✔ Interactive Power BI Dashboard
-
-**Tools Used**
-
-Power BI • SQL • Excel • Tableau
-
----
-
-## 💳 Debit & Credit Analytics
-
-<img src="https://media.tenor.com/NOYF3f82b_gAAAAC/programmer.gif" width="500">
-
-✔ Credit Monitoring
-
-✔ Debit Monitoring
-
-✔ Fraud/Risk Analysis
-
-✔ KPI Dashboard
-
-✔ Business Insights
-
-**Tools Used**
-
-Power BI • SQL • Excel
-
----
-
-## 📈 Sales Dashboard
-
-<img src="https://media.tenor.com/rePDfDWO3XoAAAAC/hacking.gif" width="500">
-
-✔ Sales Trends
-
-✔ Customer Insights
-
-✔ Regional Analysis
-
-✔ Profitability Dashboard
-
----
-
-# 💼 Skills
-
-| Skill | Level |
-|--------|--------|
-| Advanced Excel | ⭐⭐⭐⭐⭐ |
-| SQL | ⭐⭐⭐⭐⭐ |
-| Power BI | ⭐⭐⭐⭐⭐ |
-| Tableau | ⭐⭐⭐⭐☆ |
-| Python | ⭐⭐⭐⭐☆ |
-| Statistics | ⭐⭐⭐⭐☆ |
-
----
-
-# 📈 GitHub Statistics
-
-<p align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=connectnikhiljaiswal-droid&show_icons=true&theme=tokyonight"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=connectnikhiljaiswal-droid&layout=compact&theme=tokyonight"/>
+<img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r"/>
 
 </p>
 
 ---
 
-# 🔥 GitHub Streak
+# 🌐 Connect With Me
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=connectnikhiljaiswal-droid&theme=tokyonight"/>
-
-</p>
-
----
-
-# 📊 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=connectnikhiljaiswal-droid&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=connectnikhiljaiswal-droid&theme=algolia&margin-w=10"/>
-
-</p>
-
----
-
-# 🌍 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/connectnikhiljaiswal-droid">
-<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
 
 ---
-
-<div align="center">
-
-## ⭐ Thanks for visiting my profile!
-
-<img src="https://media.tenor.com/LvLaG5hPCncAAAAC/data-analysis.gif" width="400"/>
-
-*"Turning Data into Decisions."*
-
-</div>
